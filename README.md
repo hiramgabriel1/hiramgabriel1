@@ -57,36 +57,6 @@ My long-term goal is to build software companies powered by products I create my
 
 ---
 
-### 🤖 AI CRM Automation Platform
-
-CRM platform that automates communication across:
-
-* WhatsApp
-* Instagram
-* Facebook
-* TikTok
-
-Features:
-
-* AI-powered conversations
-* Lead qualification
-* Sales automation
-* Inventory synchronization
-* Real-time customer support
-
----
-
-### 🍽️ Restaurant & Cafeteria SaaS
-
-Modern infrastructure for restaurants and cafeterias:
-
-* Orders
-* Payments
-* Inventory
-* Kitchen workflows
-* Real-time updates
-* Automation
-
 Tech Focus:
 
 * Redis
