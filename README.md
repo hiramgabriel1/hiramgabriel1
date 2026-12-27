@@ -2,8 +2,6 @@
 
 <code>hiram.dev@GitHub:~$ cat README.md</code>
 
-[Me](#me) • [About](#about-me) • [Projects](#projects) • [Current Focus](#current-focus)
-
 <h1 align="center">💻 Hey, I'm hiram.dev 💻</h1>
 <h3 align="center">🚀 Fullstack Developer & SaaS Builder 🚀</h3>
 
