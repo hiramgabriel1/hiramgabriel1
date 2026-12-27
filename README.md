@@ -57,26 +57,6 @@ My long-term goal is to build software companies powered by products I create my
 
 ---
 
-<a name="projects"></a>
-
-## 🚀 Projects
-
-### 🌐 DevsHub
-
-Developer platform focused on helping developers:
-
-* Build their professional presence
-* Showcase projects and experience
-* Discover opportunities
-* Connect with other developers
-* Share knowledge and resources
-
-Vision:
-
-> Become the modern hub where developers build reputation through real projects instead of traditional resumes.
-
----
-
 ### 🤖 AI CRM Automation Platform
 
 CRM platform that automates communication across:
