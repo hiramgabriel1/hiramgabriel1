@@ -144,36 +144,6 @@ Capabilities:
 * 🔄 DevOps & automation
 * 🚀 Growing products from idea to business
 
----
-
-## 🛠️ Tech Stack
-
-### Frontend
-
-* TypeScript
-* React
-* Next.js
-* SvelteKit
-* TailwindCSS
-
-### Backend
-
-* Node.js
-* NestJS
-* Express
-* PostgreSQL
-* Redis
-* RabbitMQ
-
-### DevOps & Infrastructure
-
-* Docker
-* Linux
-* Nginx
-* CI/CD
-* Cloud Platforms
-
----
 
 <p align="center">
   <b>Building products, not just projects.</b>
