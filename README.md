@@ -57,44 +57,6 @@ My long-term goal is to build software companies powered by products I create my
 
 ---
 
-Tech Focus:
-
-* Redis
-* RabbitMQ
-* WebSockets
-* Workers
-* Event-Driven Architecture
-* Stripe Integrations
-
----
-
-### 📄 AI Contract Reader
-
-AI-powered contract analysis system.
-
-Capabilities:
-
-* Upload contracts
-* Create dedicated chats per document
-* Ask contextual questions
-* Detect potential risks
-* Explain complex legal language
-
----
-
-<a name="current-focus"></a>
-
-## 🚀 Current Focus
-
-* ⚡ Mastering scalable backend systems
-* ☁️ Learning cloud-native architecture
-* 🐳 Docker & Kubernetes
-* 📦 Queue-based infrastructures
-* 🧠 AI-powered products
-* 🔄 DevOps & automation
-* 🚀 Growing products from idea to business
-
-
 <p align="center">
   <b>Building products, not just projects.</b>
 </p>
